@@ -39,7 +39,7 @@ Türkçeden İspanyolcaya çeviri ve oturum geçmişi
 - Çeviri kalitesi servise bağlıdır.
 
 ## Yapay zekâ kullanımı
-Kodun ve bu README'nin ilk hâli Claude yardımıyla hazırlandı. Çeviri servisi ve README güncellemesinde ChatGPT kullanıldı.
+Projenin geliştirilmesi sırasında Claude ve ChatGPT'den destek aldım. Uygulamanın işlevsel testlerini ve hata kontrollerini kendim gerçekleştirdim.
 
 ## Öğrenci
 Nursena Karaduman — Öğrenci No: 250541046
